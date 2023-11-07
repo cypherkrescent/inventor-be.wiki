@@ -1,6 +1,6 @@
 **Architectural Design Pattern Explained**
 
-**Introduction:** **Architectural Design Pattern  **
+**Introduction:** 
 1. **What is Software Architecture?**
  A software architecture is a description of the subsystems and components of a software system and the relationships between them. 
  ***What is a Subsystem?***
