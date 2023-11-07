@@ -9,4 +9,5 @@ Here's how to Contribute to the wiki
 - Create a new page
 - Use correct naming e.g 1.Introduction
 - Save changes
+- Add link in the readme
 - Open a pr(pull request)
