@@ -12,34 +12,57 @@ Even though an architectural pattern conveys an image of a system, it is not an 
 
 **Types of architectural patterns**
 
+1. Multitier architecture
 
-Multitier architecture
-Model–view–controller
-Domain-driven design
-Blackboard pattern
-Sensor–controller–actuator
-Presentation–abstraction–control
-Component-based
-Monolithic application
-Layered
-Pipes and filters
-Database-centric
-Blackboard
-Rule-based
-Event-driven aka implicit invocation
-Publish-subscribe
-Asynchronous messaging
-Microkernel
-Reflection
-Client-server (multitier architecture exhibits this style)
-Shared nothing architecture
-Space-based architecture
-Object request broker
-Peer-to-peer
-Representational state transfer (REST)
-Service-oriented
-Cloud computing patterns 
+2. Model–view–controller
 
+3. Domain-driven design
+
+4. Blackboard pattern
+
+5. Sensor–controller–actuator
+
+6. Presentation–abstraction–control
+
+7. Component-based
+
+8. Monolithic application
+
+9. Layered
+
+10. Pipes and filters
+
+11. Database-centric
+
+12. Blackboard
+
+13. Rule-based
+
+14. Event-driven aka implicit invocation
+
+15. Publish-subscribe
+
+16. Asynchronous messaging
+
+17. Microkernel
+
+18. Reflection
+
+19. Client-server (multitier architecture exhibits this style)
+
+20. Shared nothing architecture
+
+21. Space-based architecture
+
+22. Object request broker
+
+23. Peer-to-peer
+
+24. Representational state transfer (REST)
+
+25. Service-oriented
+
+26. Cloud computing patterns 
 
 
 
