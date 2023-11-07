@@ -15,4 +15,4 @@ organizing the relationships between them.
 A design pattern provides a scheme for refining the subsystems or components of a software system, or the 
 relationships between them. It describes a commonly recurring structure of communicating components that solves a general design problem within a particular context.
 
-Therefore, an architectural design pattern a is structural organization scheme for refining the subsystems or components of a software system or the relationship between them.
+Therefore, an **architectural design pattern** a is structural organization scheme for refining the subsystems or components of a software system or the relationship between them.
