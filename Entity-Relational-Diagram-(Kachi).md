@@ -1,4 +1,4 @@
-**## What is an Entity?**
+**## **What is an Entity**?**
 Entities are concepts or objects within the system, and they are shown in the diagram as rectangles. The line that makes the rectangle can also indicate further information about the entity. For example, an entity rectangle with a single solid line is a normal entity. One with two lines receives its definition from other entities. Those with double lines in the diagram don't have a meaning without relationships to other entities.
 
 **## What is an Entity Relationship Diagram?**
