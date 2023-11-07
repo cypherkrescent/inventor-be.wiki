@@ -1,4 +1,4 @@
-# What is an ERD diagram?
+# What is an ERD?
 
 * What is an ER Diagram?
 An Entity Relationship Diagram (ER Diagram) pictorially explains the relationship between entities to be stored in a database. Fundamentally, the ER Diagram is a structural design of the database. It acts as a framework created with specialized symbols for the purpose of defining the relationship between the database entities. ER diagram is created based on three principal components: entities, attributes, and relationships.
