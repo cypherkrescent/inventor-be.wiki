@@ -1,1 +1,1 @@
-##What is an ERD diagram?
+# What is an ERD diagram?
